@@ -1,0 +1,11 @@
+.DS_Store
+.obsidian/
+node_modules/
+.env
+.env.*
+*.zip
+*.[hH][eE][iI][cCfF]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[mM][oO][vV]
+*.[mM][pP]4

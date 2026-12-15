@@ -1,0 +1,9 @@
+{
+  "id": "live-photo-gallery",
+  "name": "Live Photo Gallery",
+  "version": "0.2.1",
+  "minAppVersion": "1.6.0",
+  "description": "导入实况和静态照片，自动匹配同名 MOV，左右翻页并为每张照片单独写标注。",
+  "author": "meyegaogao",
+  "isDesktopOnly": true
+}
