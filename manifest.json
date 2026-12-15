@@ -1,9 +1,10 @@
 {
   "id": "live-photo-gallery",
   "name": "Live Photo Gallery",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "minAppVersion": "1.6.0",
-  "description": "导入实况和静态照片，自动匹配同名 MOV，左右翻页并为每张照片单独写标注。",
-  "author": "meyegaogao",
+  "description": "导入并播放 iPhone 实况照片（Live Photos），自动配对同名 MOV，支持横向翻页、逐张标注和旋转。",
+  "author": "linzuolvke",
+  "authorUrl": "https://github.com/linzuolvke",
   "isDesktopOnly": true
 }
